@@ -15,7 +15,7 @@
   box-sizing: border-box;
 }
 
-/* Mobile styles */
+/* Mobile breakpoint */
 html {
   overflow-x: hidden;
 }
@@ -94,7 +94,7 @@ main {
 }
 
 .card {
-  width: auto;
+  width: 100%;
   height: fit-content;
   margin-top: 32px;
   border: solid 0.5px var(--card-border);
@@ -121,7 +121,7 @@ h3 {
 }
 
 .card-body {
-  padding: 14px 28px 4px 20px;
+  padding: 14px 21px 4px 20px;
 }
 
 #about-me p {
@@ -207,7 +207,7 @@ footer {
 /* Tablet breakpoint */
 @media (min-width: 768px) {
   main {
-    max-width: 75vw;
+    max-width: 70vw;
   }
 
   #skills-wrapper {
@@ -216,7 +216,7 @@ footer {
 }
 
 /* Laptop breakpoint */
-@media (min-width: 992px) {
+@media (min-width: 1024px) {
   body {
     flex-flow: row nowrap;
     align-items: flex-start;
@@ -292,8 +292,6 @@ footer {
   }
 
   .card {
-    width: 100%;
-    height: fit-content;
     border-top: solid 0.5px var(--card-border);
     border-right: solid 0.5px var(--card-border);
     border-bottom: solid 0.5px var(--card-border);
@@ -302,7 +300,6 @@ footer {
     border-bottom-right-radius: 6px;
     border-top-left-radius: 0;
     border-bottom-left-radius: 0;
-    box-shadow: rgba(5 14 18 / 0.8) 1px 2px 3px;
     background: linear-gradient(22.5deg, rgb(5 14 18) 0%, rgb(29 31 36) 100%);
   }
 
@@ -320,7 +317,7 @@ footer {
 }
 
 /* Desktop breakpoint */
-@media (min-width: 1200px) {
+@media (min-width: 1280px) {
   main {
     max-width: 40vw;
   }
